@@ -1,28 +1,35 @@
-## Hi, I'm Arham 👋
+# Arham Cheema
 
-Software Engineering student at **Western University** (graduating May 2027), based in London, Ontario.
-I build full-stack apps, data pipelines and machine learning models, often for real businesses.
-
-### Featured projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [**StoreFlow**](https://github.com/ArhamC/storeflow) | Cash-flow dashboard for a multi-store business, connected to the QuickBooks Online API | React, Node.js/Express, PostgreSQL |
-| [**BeatViz**](https://github.com/ArhamC/BeatVizuals) | Audio-reactive visualizer plugin (VST3 + standalone) that turns a beat into a video for social media | C++, JUCE |
-| **ComFlux** *(capstone, private)* | Commodity market platform: loads 17,000+ daily oil and gas prices into PostgreSQL and backtests next-day price-direction models | Python, scikit-learn, LightGBM, Node.js |
-| **Liver tissue classifier** *(course project, private)* | ResNet-18 model that classifies decellularized vs. native liver tissue images | Python, PyTorch, OpenCV |
-
-### Experience
-
-**Software Developer (Contract), GDP Electric** · Summers 2024–2026
-Built a financial tracking app on the QuickBooks Online API for 3 retail stores (~$3M in annual sales), and the company website.
-
-### Tech
-
-**Languages:** Python, JavaScript, SQL, C++, C#
-**Frameworks:** React, Node.js, Express, PyTorch, scikit-learn, JUCE, Unity
-**Data & cloud:** PostgreSQL, Docker, Google Cloud Build, Git
-
-### Contact
+Software Engineering student at Western University (BESc, expected May 2027), based in London, Ontario.
+Focused on full-stack development, data engineering and applied machine learning.
 
 [LinkedIn](https://www.linkedin.com/in/arham-cheema-921ba7296/) · aforarham@gmail.com
+
+---
+
+## Professional Experience
+
+**Software Developer (Contract), GDP Electric**, London, ON · Summers 2024–2026
+
+- Built a financial tracking application on the QuickBooks Online API that monitors cash flow and accounts across 3 retail locations (~$3M in combined annual sales), replacing manual spreadsheet tracking.
+- Built and maintained the company website (HTML, CSS, PHP).
+- [**StoreFlow**](https://github.com/ArhamC/storeflow): an open-source rebuild of the financial tracking application, using sample data. React, Node.js/Express, PostgreSQL, QuickBooks Online API.
+
+## Academic Projects
+
+**ComFlux: Commodity Market Intelligence Platform** · SE 4450 Capstone, 2026–2027 *(private repository)*
+Led the backend, data integration and prediction model for a team of 5. Python data loaders ingest 17,000+ daily oil and natural gas prices into PostgreSQL. Next-day price direction models (logistic regression, LightGBM) are backtested over 2009–2025.
+
+**Liver Tissue Image Classifier** · DS 3000 Machine Learning, 2026 *(private repository)*
+ResNet-18 model in PyTorch that classifies decellularized and native liver tissue images, with colour-invariant OpenCV preprocessing.
+
+## Personal Projects
+
+- [**BeatVizuals**](https://github.com/ArhamC/BeatVizuals): audio-reactive visualizer plugin (VST3 and standalone) that renders music into shareable video. C++, JUCE.
+- [**Side Street**](https://github.com/ArhamC/event-radar): map of small local events in London, Ontario, collected daily from public listings. React, Express, PostGIS.
+
+## Technical Skills
+
+**Languages:** Python, JavaScript, SQL, C++, C#
+**Frameworks & Libraries:** React, Node.js, Express, PyTorch, scikit-learn, JUCE, Unity
+**Data & Tools:** PostgreSQL, Docker, Google Cloud Build, Git
