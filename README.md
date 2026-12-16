@@ -1,28 +1,12 @@
-## Hi, I'm Arham 👋
+Hi, I'm Arham. I'm finishing Software Engineering at Western (done in May 2027) and live in London, Ontario.
 
-Software Engineering student at **Western University** (graduating May 2027), based in London, Ontario.
-I build full-stack apps, data pipelines and machine learning models, often for real businesses.
+Most of what I've built lately:
 
-### Featured projects
+- [storeflow](https://github.com/ArhamC/storeflow) - my brother runs 3 stores and was tracking their money by hand. This pulls everything from QuickBooks into one dashboard. React, Express, Postgres.
+- [BeatVizuals](https://github.com/ArhamC/BeatVizuals) - a C++/JUCE plugin that turns a beat into a visualizer video you can post.
+- ComFlux - my capstone (private repo). I did the backend and the oil and gas price models. Turns out predicting next-day prices is hard, and we say so on the dashboard.
+- A liver tissue image classifier in PyTorch for my ML course (also private).
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**StoreFlow**](https://github.com/ArhamC/storeflow) | Cash-flow dashboard for a multi-store business, connected to the QuickBooks Online API | React, Node.js/Express, PostgreSQL |
-| [**BeatViz**](https://github.com/ArhamC/BeatVizuals) | Audio-reactive visualizer plugin (VST3 + standalone) that turns a beat into a video for social media | C++, JUCE |
-| **ComFlux** *(capstone, private)* | Commodity market platform: loads 17,000+ daily oil and gas prices into PostgreSQL and backtests next-day price-direction models | Python, scikit-learn, LightGBM, Node.js |
-| **Liver tissue classifier** *(course project, private)* | ResNet-18 model that classifies decellularized vs. native liver tissue images | Python, PyTorch, OpenCV |
+I mostly write Python and JavaScript, plus some C++ and C#.
 
-### Experience
-
-**Software Developer (Contract), GDP Electric** · Summers 2024–2026
-Built a financial tracking app on the QuickBooks Online API for 3 retail stores (~$3M in annual sales), and the company website.
-
-### Tech
-
-**Languages:** Python, JavaScript, SQL, C++, C#
-**Frameworks:** React, Node.js, Express, PyTorch, scikit-learn, JUCE, Unity
-**Data & cloud:** PostgreSQL, Docker, Google Cloud Build, Git
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/arham-cheema-921ba7296/) · aforarham@gmail.com
+Reach me on [LinkedIn](https://www.linkedin.com/in/arham-cheema-921ba7296/) or at aforarham@gmail.com.
