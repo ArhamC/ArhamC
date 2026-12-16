@@ -17,8 +17,8 @@ Application built on the QuickBooks Online API that monitors cash flow and accou
 Built the company website in 2024, then updated and maintained it in 2025.  
 *HTML, CSS, PHP*
 
-**[Humanoid Robot Walking Simulation](https://github.com/ArhamC/webots-sim)** · Software Lead, Webots Club, Western University, 2025–present  
-Simulated ROBOTIS OP3 humanoid in Webots that learns to walk. A TensorFlow convolutional network reads camera and motion sensors, drives 12 leg motors, and is trained with neuroevolution over 300+ generations.  
+**[Humanoid Robot Walking Simulation](https://github.com/ArhamC/webots-sim)** · Software Lead, Webots Club, Western University, 2025–2026  
+Simulated ROBOTIS OP3 humanoid in Webots that learns to walk. As one of 2 software developers, I updated the club's existing code: refining the reward function and the TensorFlow neural network and neuroevolution training loop.  
 *Python, TensorFlow/Keras, Gymnasium, OpenCV, Webots*
 
 **ComFlux: Commodity Market Intelligence Platform** · SE 4450 Capstone, Western University, 2026–2027 *(private repository)*  
